@@ -1,0 +1,29 @@
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:#f5f7fb;
+}
+
+header{
+  background:linear-gradient(135deg,#3157d5,#6938d8);
+  color:white;
+  text-align:center;
+  padding:50px 20px;
+}
+
+.card{
+  background:white;
+  margin:15px;
+  padding:20px;
+  border-radius:15px;
+  box-shadow:0 4px 15px rgba(0,0,0,.1);
+}
+
+.btn{
+  display:inline-block;
+  background:#3157d5;
+  color:white;
+  padding:10px 16px;
+  border-radius:10px;
+  text-decoration:none;
+}
